@@ -1,12 +1,12 @@
-# Site Information
+# 站点信息
 title: Morost
-description: ""
+description: "morost's blog"
 url: https://morostcode.github.io
 repo: MorostCode/MorostCode.github.io
 lang: zh-CN
 timezone: Africa/El_Aaiun
 
-# Social Media and External URLs
+# 社交媒体和外部链接
 github: MorostCode
 zhihu: MorostCode
 twitter: MorostCode
@@ -17,10 +17,10 @@ menu:
   - title: "About"
     url: "/about.html"
 
-# SEO and Analytics
-google_analytics: G-KS7EDB6BRM
+# SEO 和分析 Google Analytics 统计站点的访问数据
+google_analytics: G-WB5YZRZGVR
 
-# Build Settings
+# 构建设置
 paginate: 10
 post_ext: md
 page_ext: md
@@ -39,9 +39,6 @@ collections:
   posts:
     output: true
     permalink: /:year-:month-:day/:title.html
-  posts_en:
-    output: true
-    permalink: /en/:year-:month-:day/:title.html
     sort_by: date
 
 include: [".htaccess"]
@@ -55,15 +52,16 @@ exclude:
     "node_modules",
   ]
 
-# Plugins
+# 插件
 plugins:
   - jekyll-paginate
   - jekyll-pdf-embed
   - jekyll-sitemap
   - jekyll-feed
 
-# Custom Site Settings
-showBuyCoffee: true
+# 自定义站点设置
+# 是否展示赞赏入口
+showBuyCoffee: false
 payImage: //gw.alipayobjects.com/zos/k/vb/1.png
 assetUrl: //tw93.fun/images/
 defaultImage: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==

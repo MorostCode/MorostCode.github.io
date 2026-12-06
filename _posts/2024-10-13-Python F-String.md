@@ -6,8 +6,6 @@ summary: 111
 categories: Share
 ---
 
-# F-String
----
 ## 简介
 ---
 f-string，亦称为格式化字符串常量（formatted string literals）,主要目的是使格式化字符串的操作更加简便。
