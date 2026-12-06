@@ -5,5 +5,3 @@ gem 'jekyll-paginate'
 gem 'jekyll-sitemap'
 gem "jekyll-pdf-embed"
 gem 'jekyll-feed'
-gem 'tzinfo'
-gem 'tzinfo-data'

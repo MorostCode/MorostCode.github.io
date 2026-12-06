@@ -4,6 +4,14 @@
 window.requestAnimationFrame = window.requestAnimationFrame || window.mozRequestAnimationFrame || window.webkitRequestAnimationFrame || window.msRequestAnimationFrame;
 
 document.addEventListener("DOMContentLoaded", function () {
+
+  var zoomImgs = document.querySelectorAll('.entry-content img');
+  (zoomImgs && zoomImgs.length > 0) && loadScript("https://gw.alipayobjects.com/os/k/s3/lightense.min.js", function () {
+    Lightense && Lightense(zoomImgs,{
+      background: 'rgba(255, 255, 255, .8)',
+    });
+  });
+
   if (!isPC()) {
     return;
   }
@@ -105,12 +113,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  var zoomImgs = document.querySelectorAll('.entry-content img');
-  (zoomImgs && zoomImgs.length > 0) && loadScript("https://gw.alipayobjects.com/os/k/x5/intense.min.js", function () {
-    Intense && Intense(zoomImgs);
-  });
 }, false);
-
 
 function isPC() {
   var userAgentInfo = navigator.userAgent;
