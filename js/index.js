@@ -1,7 +1,6 @@
 /**
  * Created by Tw93 on 2017/1/31.
  */
-window.requestAnimationFrame = window.requestAnimationFrame || window.mozRequestAnimationFrame || window.webkitRequestAnimationFrame || window.msRequestAnimationFrame;
 
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -22,84 +21,6 @@ document.addEventListener("DOMContentLoaded", function () {
     document.getElementById("J_header").setAttribute('class', (delta > 0 && afterScrollTop > 0) ? 'header-menu header-menu-overflow' : 'header-menu');
     beforeScrollTop = afterScrollTop;
   });
-
-  var width = window.innerWidth;
-  var height = 260;
-
-  var canvas = document.getElementById('J_firework_canvas');
-  canvas.width = width;
-  canvas.height = height;
-  var ctx = canvas.getContext('2d');
-
-  var points = [];
-
-  var mouse = {
-    x: 0,
-    y: 9999,
-  };
-
-  function Point(x, y, speed, width, color) {
-    this.x = x;
-    this.y = y;
-    this.width = width;
-    this.color = color;
-    this.alpha = Math.random() - 0.1;
-    this.speed = speed;
-
-    this.active = true;
-
-    this.physx = function () {
-      this.y += this.speed;
-      if (this.y > canvas.height) this.kill();
-    };
-
-    this.kill = function () {
-      points.splice(points.indexOf(this), 1);
-      this.active = false;
-    };
-
-    this.draw = function () {
-      ctx.beginPath();
-      ctx.arc(this.x, this.y, this.width, 0, Math.PI * 2, true);
-      ctx.fillStyle = this.color;
-      ctx.lineWidth = this.width;
-
-      ctx.save();
-      ctx.globalAlpha = this.alpha;
-      ctx.fill();
-      ctx.restore();
-    };
-  };
-
-  function drawFirework() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    for (var i = 0; i < 5; i++) {
-      var posX = mouse.x + Math.random() * 10;
-      var posY = mouse.y + Math.random() * 10;
-
-      points.push(new Point(posX, posY, 1 + Math.random() * 2, 5, 'white'));
-    }
-
-    for (var i in points) {
-      if (points[i].active) {
-        points[i].draw();
-        points[i].physx();
-      }
-    }
-    requestAnimationFrame(drawFirework);
-  }
-
-  drawFirework();
-
-  document.onmousemove = function (e) {
-    mouse.x = e.pageX;
-    mouse.y = e.pageY;
-  }
-  document.onmouseout = function (e) {
-    mouse.x = 0;
-    mouse.y = 9999;
-  }
-
 
   var qrTextEl = document.getElementById('J_qr_text');
   var isShowQr = qrTextEl && qrTextEl.offsetParent;
