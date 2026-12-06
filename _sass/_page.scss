@@ -463,8 +463,7 @@ iframe {
   height: 260px;
   background-color: $header-color;
   background-image: url("/images/black_ribbon.png");
-  background-size: auto 115%;      /* 高度放到 299px，产生约 39px 垂直余量 */
-  // background-size: cover;
+  background-size: auto;
   background-position: center;
   background-repeat: no-repeat;
   display: none;
