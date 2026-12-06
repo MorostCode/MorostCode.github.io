@@ -463,9 +463,11 @@ iframe {
   height: 260px;
   background-color: $header-color;
   background-image: url("/images/black_ribbon.png");
-  background-position: center 70%;
+  background-size: auto 115%;      /* 高度放到 299px，产生约 39px 垂直余量 */
+  background-position: 70% 60%;    /* X 靠右保留人物，Y 才真正生效 */
+  // background-size: cover;
+  // background-position: center;
   background-repeat: no-repeat;
-  background-size: cover;
   display: none;
   svg {
     position: relative;
