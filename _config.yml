@@ -1,5 +1,5 @@
 # 站点信息
-title: Morost
+title: Morost 的博客
 description: "morost's blog"
 url: https://morostcode.github.io
 repo: MorostCode/MorostCode.github.io
@@ -9,15 +9,13 @@ timezone: Africa/El_Aaiun
 # 社交媒体和外部链接
 github: MorostCode
 zhihu: MorostCode
-twitter: MorostCode
-v2ex: MorostCode
 menu:
-  - title: "Categories"
+  - title: "分类"
     url: "/categories.html"
-  - title: "About"
+  - title: "关于"
     url: "/about.html"
 
-# SEO 和分析 Google Analytics 统计站点的访问数据
+# SEO 和分析: Google Analytics 统计站点的访问数据
 google_analytics: G-WB5YZRZGVR
 
 # 构建设置
