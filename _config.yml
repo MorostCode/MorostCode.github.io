@@ -1,5 +1,8 @@
 # 站点信息
+# title 用于浏览器标签页标题、SEO 等完整名称
 title: Morost 的博客
+# brand 仅用于页面左上角的站点标识，留空则回退到 title
+brand: Morost
 description: "morost's blog"
 url: https://morostcode.github.io
 repo: MorostCode/MorostCode.github.io

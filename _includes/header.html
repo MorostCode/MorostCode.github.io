@@ -5,7 +5,7 @@
 <div class="header-menu" id="J_header">
   <ul class="header-item-container">
     <li class="header-item-title {{homeActive}}">
-      <a href="{{site.url}}/" class="title"> {{ site.title }}</a>
+      <a href="{{site.url}}/" class="title"> {{ site.brand | default: site.title }}</a>
     </li>
 
     {% for menu in site.menu reversed %}

@@ -1,6 +1,13 @@
 <head>
   <meta charset="utf-8">
-  <title>{% if page.layout == 'post' or page.hideHomeActive or page.is404 %}{{ page.title }} - {% endif %}{{ site.title }}</title>
+  {%- comment -%}
+    标签页标题后缀：文章页用短名（brand），其余页面用完整站点名（title）。
+  {%- endcomment -%}
+  {%- assign tabTitleSuffix = site.title -%}
+  {%- if page.layout == 'post' -%}
+    {%- assign tabTitleSuffix = site.brand | default: site.title -%}
+  {%- endif -%}
+  <title>{% if page.layout == 'post' or page.hideHomeActive or page.is404 %}{{ page.title }} - {% endif %}{{ tabTitleSuffix }}</title>
   <meta name="description" content="{{ site.description }}{% if page.categories %}{{ page.categories }}{% endif %}{% if page.summary %}{{ page.summary }}{% endif %}">
   {% if page.tags %}
   <meta name="keywords" content="{{ page.tags | join: ', ' }}">

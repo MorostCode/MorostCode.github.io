@@ -457,10 +457,12 @@ iframe {
 
 // Header
 .entry-header {
+  padding-top: $menu-height;
   position: relative;
   overflow: hidden;
   width: 100%;
   height: 260px;
+  background-origin: content-box;
   background-color: $header-color;
   background-image: url("/images/black_ribbon.png");
   background-size: cover;
@@ -470,20 +472,10 @@ iframe {
   svg {
     position: relative;
     z-index: 1;
-    margin-top: 60px;
+    margin-top: 0px;
   }
   @media #{$medium} {
     display: block;
-  }
-}
-.entry-header {
-  padding-top: $menu-height;
-  background-origin: content-box;
-  background-size: contain;
-  background-color: #2a2a2c;
-
-  svg {
-    margin-top: 0;
   }
 }
 
