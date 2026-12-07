@@ -476,6 +476,16 @@ iframe {
     display: block;
   }
 }
+.entry-header {
+  padding-top: $menu-height;
+  background-origin: content-box;
+  background-size: contain;
+  background-color: #2a2a2c;
+
+  svg {
+    margin-top: 0;
+  }
+}
 
 .header-menu {
   position: absolute;
