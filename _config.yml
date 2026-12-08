@@ -6,12 +6,11 @@ brand: Morost
 description: "morost's blog"
 url: https://morostcode.github.io
 repo: MorostCode/MorostCode.github.io
-lang: zh-CN
-timezone: Africa/El_Aaiun
+lang: zh_CN
+timezone: Asia/Shanghai
 
 # 社交媒体和外部链接
 github: MorostCode
-zhihu: MorostCode
 menu:
   - title: "分类"
     url: "/categories.html"
@@ -48,7 +47,7 @@ exclude:
     "Gemfile",
     "Gemfile.lock",
     "README.md",
-    "LICENSE",
+    "License",
     "package.json",
     "node_modules",
   ]
@@ -59,10 +58,3 @@ plugins:
   - jekyll-pdf-embed
   - jekyll-sitemap
   - jekyll-feed
-
-# 自定义站点设置
-# 是否展示赞赏入口
-showBuyCoffee: false
-payImage: //gw.alipayobjects.com/zos/k/vb/1.png
-assetUrl: //tw93.fun/images/
-defaultImage: data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
